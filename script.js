@@ -15,5 +15,8 @@ tl.from(['.logo', 'li'], {
 })
 
 tl.from('h1', {
-  
+  y: 20,
+  opacity: 0,
+  duration: 1,
+  scale: 0.2
 })
