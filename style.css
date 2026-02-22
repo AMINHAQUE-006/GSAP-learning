@@ -6,8 +6,8 @@
 }
 
 html, body {
-  height: 100;
-  width: 100;
+  height: 100%;
+  width: 100%;
 }
 
 body {
@@ -15,7 +15,7 @@ body {
 }
 
 nav {
-      background-color: black;
+      background-color: rgb(31, 31, 31);
       padding: 15px 40px;
       display: flex;
       justify-content: space-between;
@@ -74,6 +74,26 @@ nav {
       }
     }
 
+    .page1 {
+     height: 100%; 
+     width: 100%;
+     background-color: rgb(58, 58, 58);
+    }
+
+    .page2 {
+     height: 100%; 
+     width: 100%;
+     background-color: rgb(168, 207, 25);
+     overflow-x: hidden;
+    }
+
+    .page3 {
+     height: 100%; 
+     width: 100%;
+     background-color: rgb(14, 47, 156);
+     overflow-x: hidden;
+    }
+
     h1 {
       color: white;
       position: absolute;
@@ -82,4 +102,12 @@ nav {
       transform: translate(-50%, -50%);
       font-size: 100px;
       white-space: nowrap;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      color: white;
+      font-size: 40vw;
+      white-space: nowrap;
+      text-transform: uppercase;
     }
